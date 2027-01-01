@@ -1,0 +1,58 @@
+{
+  "arch": "GLR-SCAS-final-v1",
+  "policy": {
+    "prefixes": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "fs_factor": 1.6615397863957628,
+    "rho_ref": 0.1095931581898748,
+    "dataset_rho": [
+      0.056429976214912456,
+      0.1557870514141889
+    ],
+    "cap": 0.2,
+    "modulation": "sqrt_relative_raw",
+    "selection": "least_total_then_phase_then_batch_order"
+  },
+  "seed": 151219,
+  "source": {
+    "audited.py": "cfa374ee48c1eb6bfa4ce44366fb252573f31ebc3988e6dcb21a79a07171035c",
+    "base16.py": "c41a4a1a709f863305633f9ec1a8df9c7099c7619937508786e9e11386e28a86",
+    "cache.py": "950c7e1fdb5579b4a4bfcd7dc1f9571afa8f914402453991d95689a876b69f90",
+    "continuous.py": "05746f70bcecfea064648523407b2621117a898cafd28549e2754bd4c2fadf99",
+    "engine16.py": "9d4da6aac15f4bed3335c57fa09f33b83b8fc90c3cbf2dcd83890fc2f4a2870e",
+    "input16.py": "f15248438f991114bb74a559b57494e1dbbdfbce1d4d20342abc4e294098e11a",
+    "local16.py": "7834ff2c2cbe4364ee11cedb6313d97679e831c7032bdcd87e4f9f35a65642ce",
+    "model12.py": "a4e43df934a7a71da8e62e696aba263d214c5ea92a685646f7693725aae135a3",
+    "rng.py": "24c9ee0cb879dbbd059739ba40f07d2be78620d785ca6ea3a62e3d66f8a28d47",
+    "sample12.py": "e15c78d00a2364709a3b8605e3f72e097b86ffc627c1d4d96a3939cbcf5c26e7",
+    "scas_data.py": "df04416fdd8d6b53b4a8dbcb55d1816fd68a076644e9f3269e462f9f9a3e1c6b",
+    "scas_policy.py": "a56c6fdf508bbce5c683a4dc4dfcccc45adc0d8631ccf66647c107006870b6a2",
+    "train.py": "f197433e0a0617a3a6d56ae620a768bf84b368d5896db0a8ff5698dba77642d9",
+    "mean.pt": "7df9003cce83f42b0e6d4a66ec9eafa474ecfd1f56e529eab590b7189b969c27",
+    "val15.json": "0d54e7f551e9d668d51bc15e10e355b44b28465a71ec6c52e770ac7a39402922",
+    "run.sh": "4e8ecc48a3737f33f6fb6a8974dab5d52cc8f4872b1770752bbcb35a48a79ac2"
+  },
+  "geometry": "9bf27a2675e8f3b630021019b0c2dd8b7f7ba75828c655baccc08f3db9eef76d",
+  "hashes": {
+    "train.jsonl": "e76ad3acc21a256d5a26ff8596ae15d4ae8ff4ac0966f3fffac6beb91d50c6cb",
+    "val.jsonl": "dd0b5e00b2c999b1e8bb0a1237afddb977569f1349e225098bb29c76b1c5b5a7",
+    "sfsd-train-caption-index.json": "f3700e01520e4dcd6098c0b9a1e70a0d98eb9d119866e85da94237184fb99595"
+  },
+  "total": 30000,
+  "scas_after": 700,
+  "scas_interval": 2,
+  "batch": 12,
+  "micro": 4,
+  "lr_peak": 8e-05,
+  "lr_end": 6.4e-06,
+  "lam": 0,
+  "bias": -72,
+  "cfg": 3,
+  "initialization": "fresh, no trained adapter",
+  "params": 29150752,
+  "init": "0684bc6a8e36e007deebd1cd1de0f4bd9f16c88e23f648b1ccedbfd90a4c0c25"
+}
